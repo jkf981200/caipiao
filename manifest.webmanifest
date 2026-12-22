@@ -1,0 +1,16 @@
+{
+  "name": "双色球工作台",
+  "short_name": "双色球",
+  "description": "双色球开奖记录、号码统计、购彩记录和预算管理的本地工作台。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f1eb",
+  "theme_color": "#c8102e",
+  "icons": [
+    {"src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
